@@ -1,2 +1,2 @@
 # small-projects
-Made to store my small programs during my learning journey.
+Made to store my small but a bit significant programs during my learning journey.
